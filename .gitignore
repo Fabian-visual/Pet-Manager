@@ -1,0 +1,44 @@
+# .gitignore para Pet Manager
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+*.g.dart
+*.freezed.dart
+
+# Dependencias
+.pub-cache/
+.pub/
+
+# Build
+build/
+/android/.gradle
+/android/captures/
+/android/app/debug
+/android/app/profile
+
+# iOS
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+
+# Credenciales — ¡NUNCA subir esto a Git!
+lib/core/constants/supabase_keys.dart
+supabase/functions/.env
+.env
+*.env
+
+# IDEs
+.idea/
+.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Supabase local
+supabase/.branches
+supabase/.temp

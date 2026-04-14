@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "582307251249",
+    "project_id": "petmanager-fd7f3",
+    "storage_bucket": "petmanager-fd7f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582307251249:android:8cf4c31bb10bd886564110",
+        "android_client_info": {
+          "package_name": "com.petmanager.pet_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsBU3N_qjz11jZQKVIGOuJ7nal83SkXHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
